@@ -5,7 +5,22 @@
       "Bash(find:*)",
       "Bash(pnpm init)",
       "Bash(npm init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(node:*)",
+      "Bash(npm config set:*)",
+      "Bash(npm publish:*)",
+      "Bash(npm view:*)",
+      "Bash(npm login:*)",
+      "Bash(npm config get:*)",
+      "Bash(npm profile get:*)",
+      "Bash(echo:*)",
+      "Bash(npm link:*)",
+      "Bash(kicad --help:*)",
+      "Bash(kicad calc-trace:*)"
     ]
   }
 }

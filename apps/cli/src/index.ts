@@ -248,7 +248,7 @@ program
       output: process.stdout
     });
 
-    const askQuestion = (query: string) => {
+    const askQuestion = (query: string): Promise<string> => {
       return new Promise(resolve => rl.question(query, resolve));
     };
 

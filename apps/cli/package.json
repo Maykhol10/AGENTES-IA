@@ -1,5 +1,5 @@
 {
-  "name": "@kicad",
+  "name": "@maykhol10/kicad-agent",
   "version": "1.0.0",
   "description": "KiCad AI Agent - Expert PCB design assistant",
   "main": "dist/index.js",
