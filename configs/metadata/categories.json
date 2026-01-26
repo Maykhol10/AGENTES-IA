@@ -1,0 +1,37 @@
+{
+  "design-rules": {
+    "name": "Design Rules",
+    "description": "PCB design rules for different manufacturers",
+    "icon": "⚙️",
+    "extensions": [".kicad_dru"],
+    "destination": "design_rules/"
+  },
+  "templates": {
+    "name": "Project Templates",
+    "description": "Complete project templates to get started",
+    "icon": "📦",
+    "extensions": [".kicad_pro", ".kicad_sch", ".kicad_pcb"],
+    "destination": "./"
+  },
+  "libraries": {
+    "name": "Libraries",
+    "description": "Symbols and footprints",
+    "icon": "📚",
+    "extensions": [".kicad_sym", ".kicad_mod", ".lib", ".pretty"],
+    "destination": "libraries/"
+  },
+  "settings": {
+    "name": "Settings",
+    "description": "Global KiCad settings",
+    "icon": "🔧",
+    "extensions": [".json", ".hotkeys"],
+    "destination": "settings/"
+  },
+  "scripts": {
+    "name": "Python Scripts",
+    "description": "Automation scripts",
+    "icon": "🐍",
+    "extensions": [".py"],
+    "destination": "scripting/plugins/"
+  }
+}

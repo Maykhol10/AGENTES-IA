@@ -1,0 +1,228 @@
+{
+  "configs": [
+    {
+      "id": "jlcpcb-basic-rules",
+      "name": "JLCPCB Basic Design Rules",
+      "category": "design-rules",
+      "version": "1.0.0",
+      "kicad_version": "8.0",
+      "description": "Design rules optimized for JLCPCB's basic PCB service (2-4 layers)",
+      "author": "KiCad Community",
+      "license": "MIT",
+      "tags": ["jlcpcb", "design-rules", "manufacturing", "pcb"],
+      "files": [
+        {
+          "path": "rules.kicad_dru",
+          "destination": "design_rules/",
+          "description": "Main design rules file"
+        }
+      ],
+      "install_steps": [
+        "Copy design rules to your project directory",
+        "Open Board Setup > Design Rules > Custom Rules",
+        "Load the rules.kicad_dru file",
+        "Run Design Rule Check to verify"
+      ],
+      "compatibility": {
+        "min_kicad": "7.0",
+        "max_kicad": "9.0"
+      },
+      "dependencies": [],
+      "downloads": 0,
+      "rating": 5.0,
+      "created_at": "2026-01-26T00:00:00Z",
+      "updated_at": "2026-01-26T00:00:00Z"
+    },
+    {
+      "id": "pcbway-basic-rules",
+      "name": "PCBWay Basic Design Rules",
+      "category": "design-rules",
+      "version": "1.0.0",
+      "kicad_version": "8.0",
+      "description": "Design rules optimized for PCBWay's basic PCB service",
+      "author": "KiCad Community",
+      "license": "MIT",
+      "tags": ["pcbway", "design-rules", "manufacturing", "pcb"],
+      "files": [
+        {
+          "path": "rules.kicad_dru",
+          "destination": "design_rules/",
+          "description": "Main design rules file"
+        }
+      ],
+      "install_steps": [
+        "Copy design rules to your project directory",
+        "Open Board Setup > Design Rules > Custom Rules",
+        "Load the rules.kicad_dru file",
+        "Run Design Rule Check to verify"
+      ],
+      "compatibility": {
+        "min_kicad": "7.0",
+        "max_kicad": "9.0"
+      },
+      "dependencies": [],
+      "downloads": 0,
+      "rating": 5.0,
+      "created_at": "2026-01-26T00:00:00Z",
+      "updated_at": "2026-01-26T00:00:00Z"
+    },
+    {
+      "id": "arduino-shield-template",
+      "name": "Arduino Shield Project Template",
+      "category": "templates",
+      "version": "1.0.0",
+      "kicad_version": "8.0",
+      "description": "Complete project template for Arduino-compatible shields with pre-configured outline and standard Arduino headers",
+      "author": "KiCad Community",
+      "license": "CC-BY-SA-4.0",
+      "tags": ["arduino", "shield", "template", "beginner"],
+      "files": [
+        {
+          "path": "arduino-shield.kicad_pro",
+          "destination": "./",
+          "description": "Main project file"
+        },
+        {
+          "path": "arduino-shield.kicad_sch",
+          "destination": "./",
+          "description": "Schematic file"
+        },
+        {
+          "path": "arduino-shield.kicad_pcb",
+          "destination": "./",
+          "description": "PCB layout file"
+        }
+      ],
+      "install_steps": [
+        "Extract all files to your project directory",
+        "Open arduino-shield.kicad_pro in KiCad",
+        "Rename project to your desired name",
+        "Start designing your shield"
+      ],
+      "compatibility": {
+        "min_kicad": "7.0",
+        "max_kicad": "9.0"
+      },
+      "dependencies": [],
+      "downloads": 0,
+      "rating": 4.8,
+      "created_at": "2026-01-26T00:00:00Z",
+      "updated_at": "2026-01-26T00:00:00Z"
+    },
+    {
+      "id": "rpi-hat-template",
+      "name": "Raspberry Pi HAT Project Template",
+      "category": "templates",
+      "version": "1.0.0",
+      "kicad_version": "8.0",
+      "description": "Complete project template for Raspberry Pi HATs with pre-configured 40-pin header and HAT-compliant outline",
+      "author": "KiCad Community",
+      "license": "CC-BY-SA-4.0",
+      "tags": ["raspberry-pi", "hat", "template", "embedded"],
+      "files": [
+        {
+          "path": "rpi-hat.kicad_pro",
+          "destination": "./",
+          "description": "Main project file"
+        },
+        {
+          "path": "rpi-hat.kicad_sch",
+          "destination": "./",
+          "description": "Schematic file"
+        },
+        {
+          "path": "rpi-hat.kicad_pcb",
+          "destination": "./",
+          "description": "PCB layout file"
+        }
+      ],
+      "install_steps": [
+        "Extract all files to your project directory",
+        "Open rpi-hat.kicad_pro in KiCad",
+        "Rename project to your desired name",
+        "Start designing your HAT"
+      ],
+      "compatibility": {
+        "min_kicad": "7.0",
+        "max_kicad": "9.0"
+      },
+      "dependencies": [],
+      "downloads": 0,
+      "rating": 4.7,
+      "created_at": "2026-01-26T00:00:00Z",
+      "updated_at": "2026-01-26T00:00:00Z"
+    },
+    {
+      "id": "common-connectors-library",
+      "name": "Common Connectors Library",
+      "category": "libraries",
+      "version": "1.0.0",
+      "kicad_version": "8.0",
+      "description": "A comprehensive library of commonly used connectors including headers, terminal blocks, and board-to-board connectors",
+      "author": "KiCad Community",
+      "license": "CC-BY-SA-4.0",
+      "tags": ["connectors", "headers", "terminal-blocks", "library"],
+      "files": [
+        {
+          "path": "common_connectors.kicad_sym",
+          "destination": "symbols/",
+          "description": "Symbol library"
+        },
+        {
+          "path": "common_connectors.pretty/",
+          "destination": "footprints/",
+          "description": "Footprint library"
+        }
+      ],
+      "install_steps": [
+        "Copy common_connectors.kicad_sym to KiCad symbols directory",
+        "Copy common_connectors.pretty/ to KiCad footprints directory",
+        "Add library to Symbol Lib Table",
+        "Add library to Footprint Lib Table"
+      ],
+      "compatibility": {
+        "min_kicad": "7.0",
+        "max_kicad": "9.0"
+      },
+      "dependencies": [],
+      "downloads": 0,
+      "rating": 4.5,
+      "created_at": "2026-01-26T00:00:00Z",
+      "updated_at": "2026-01-26T00:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "design-rules",
+      "name": "Design Rules",
+      "description": "PCB design rules for different manufacturers",
+      "icon": "⚙️"
+    },
+    {
+      "id": "templates",
+      "name": "Project Templates",
+      "description": "Complete project templates to get started",
+      "icon": "📦"
+    },
+    {
+      "id": "libraries",
+      "name": "Libraries",
+      "description": "Symbols and footprints",
+      "icon": "📚"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "description": "Global KiCad settings",
+      "icon": "🔧"
+    },
+    {
+      "id": "scripts",
+      "name": "Python Scripts",
+      "description": "Automation scripts",
+      "icon": "🐍"
+    }
+  ],
+  "updated_at": "2026-01-26T00:00:00Z",
+  "version": "1.0.0"
+}

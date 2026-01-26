@@ -1,0 +1,34 @@
+# PCBWay Basic Design Rules
+# Optimized for PCBWay basic PCB service
+
+# Track Dimensions
+(track_min_width 0.15mm)
+
+# Clearance
+(clearance_min 0.15mm)
+
+# Via Dimensions
+(via_min_drill 0.3mm)
+(via_min_diameter 0.6mm)
+
+# Hole Sizes
+(hole_min_drill 0.3mm)
+
+# Board Outline
+(outline_tolerance 0.1mm)
+
+# Copper Layers
+(layer_count 2 4)
+
+# Solder Mask
+(solder_mask_clearance 0.05mm)
+
+# Silkscreen
+(silkscreen_line_width 0.15mm)
+(silkscreen_text_height 1.0mm)
+
+# PCB Dimensions
+(board_min_width 10mm)
+(board_min_height 10mm)
+(board_max_width 500mm)
+(board_max_height 500mm)

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "filename": "rpi-hat.kicad_pro",
+    "version": 8
+  },
+  "board": {
+    "page": "Raspberry Pi HAT Template",
+    "setup": {
+      "aux_origin": {
+        "x": 50,
+        "y": 50
+      },
+      "grid_origin": {
+        "x": 50,
+        "y": 50
+      },
+      "paper": {
+        "width": 330.2,
+        "height": 116.84
+      },
+      "text_variables": {
+        "project": {
+          "title": "Raspberry Pi HAT",
+          "date": "2026-01-26",
+          "revision": "1.0",
+          "company": ""
+        }
+      }
+    }
+  },
+  "schematic": {
+    "page": "Raspberry Pi HAT Template",
+    "setup": {
+      "text_variables": {
+        "project": {
+          "title": "Raspberry Pi HAT",
+          "date": "2026-01-26",
+          "revision": "1.0",
+          "company": ""
+        }
+      }
+    }
+  },
+  "libraries": [
+    {
+      "name": "RaspberryPi",
+      "type": "kicad",
+      "uri": "${KICAD7_SYMBOL_DIR}/RaspberryPi_ComputeModule4.kicad_sym"
+    }
+  ]
+}

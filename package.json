@@ -1,0 +1,27 @@
+{
+  "name": "kicad-configs-monorepo",
+  "version": "1.0.0",
+  "description": "KiCad Configuration Distribution System",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maykhol10/AGENTES-IA.git"
+  },
+  "keywords": ["kicad", "pcb", "electronics", "configuration", "templates"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

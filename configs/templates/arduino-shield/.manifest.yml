@@ -1,0 +1,37 @@
+id: arduino-shield-template
+name: Arduino Shield Project Template
+category: templates
+version: 1.0.0
+kicad_version: "8.0"
+description: Complete project template for Arduino-compatible shields with pre-configured outline and standard Arduino headers
+author: KiCad Community
+license: CC-BY-SA-4.0
+repository_url: https://github.com/Maykhol10/AGENTES-IA
+tags:
+  - arduino
+  - shield
+  - template
+  - beginner
+compatibility:
+  min_kicad: "7.0"
+  max_kicad: "9.0"
+files:
+  - path: arduino-shield.kicad_pro
+    destination: ./
+    description: Main project file
+  - path: arduino-shield.kicad_sch
+    destination: ./
+    description: Schematic file
+  - path: arduino-shield.kicad_pcb
+    destination: ./
+    description: PCB layout file
+install_steps:
+  - Extract all files to your project directory
+  - Open arduino-shield.kicad_pro in KiCad
+  - Rename project to your desired name
+  - Start designing your shield
+dependencies: []
+downloads: 0
+rating: 4.8
+created_at: 2026-01-26T00:00:00Z
+updated_at: 2026-01-26T00:00:00Z
